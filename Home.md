@@ -10,3 +10,5 @@ http://programmingsummaries.tistory.com/71
 
 https://www.eclipse.org/windowbuilder/download.php
 
+**How to read and parse CSV file in Java**
+https://www.mkyong.com/java/how-to-read-and-parse-csv-file-in-java/
