@@ -6,7 +6,7 @@ https://milooy.wordpress.com/2017/06/21/working-together-with-github-tutorial/
 
 http://programmingsummaries.tistory.com/71
 
-** 자바 이벤트 처리 정리 **
+**자바 이벤트 처리 정리**
 
 http://programmingsummaries.tistory.com/62
 
