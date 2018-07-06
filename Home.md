@@ -18,6 +18,10 @@ https://backlog.com/git-tutorial/kr/intro/intro1_1.html
 
 https://backlog.com/git-tutorial/kr/stepup/stepup1_1.html
 
+**UML 클래스 다이어그램 작성**
+
+http://www.nextree.co.kr/p6753/
+
 **지옥의 JTable 정리**
 
 http://programmingsummaries.tistory.com/71
